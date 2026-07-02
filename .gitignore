@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+*.spec.bak
+
+logs/*.log
+backups/*.bak
+backups/*.zip
+config/secret.key
+
+.venv/
+venv/
+
+.claude/

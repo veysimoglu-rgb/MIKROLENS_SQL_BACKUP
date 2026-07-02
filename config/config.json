@@ -1,0 +1,40 @@
+{
+    "connection": {
+        "server": "localhost",
+        "instance": "",
+        "auth_type": "windows",
+        "username": "",
+        "password_encrypted": "",
+        "remember_credentials": false
+    },
+    "backup": {
+        "destination_folder": "backups",
+        "name_pattern": "{database}_{date}_{time}.bak",
+        "compression": true,
+        "verify_backup": true,
+        "overwrite_existing": false,
+        "auto_create_folder": true,
+        "create_zip": false,
+        "encrypt_zip": false,
+        "exclude_system_databases": true
+    },
+    "restore": {
+        "show_info_preview": true
+    },
+    "logging": {
+        "log_folder": "logs",
+        "level": "INFO"
+    },
+    "retention": {
+        "enabled": false,
+        "days": 30
+    },
+    "application": {
+        "language": "en",
+        "theme": "dark",
+        "accent_color": "#0094FF",
+        "font_scale": 1.0,
+        "check_updates": true,
+        "start_with_windows": false
+    }
+}
